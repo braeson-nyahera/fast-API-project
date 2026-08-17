@@ -6,7 +6,7 @@ app = FastAPI()
 @app.get("/")
 def home():
     return {
-        "message": "Simple Data Reader API"
+        "message": "2nd messsage"
     }
 
 
